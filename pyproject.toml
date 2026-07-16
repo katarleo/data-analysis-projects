@@ -1,0 +1,14 @@
+[project]
+name = "notebooks-kaggle"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1",
+    "jupytext>=1.19",
+    "kaggle>=2.2",
+    "matplotlib>=3.11",
+    "numpy>=2",
+    "pandas>=3.0",
+    "scikit-learn>=1.9",
+    "seaborn>=0.13",
+]
