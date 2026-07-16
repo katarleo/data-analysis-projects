@@ -8,7 +8,7 @@
 #       format_version: '1.3'
 #       jupytext_version: 1.19.4
 #   kernelspec:
-#     display_name: Python 3 (ipykernel)
+#     display_name: kate_notebook-main
 #     language: python
 #     name: python3
 # ---
@@ -28,6 +28,9 @@
 # 5. Probability calibration analysis: reliability curves, Brier scores, isotonic recalibration.
 #
 # The companion `research_plan.md` turns the findings into a research roadmap.
+
+# %%
+print(10)
 
 # %%
 import os
